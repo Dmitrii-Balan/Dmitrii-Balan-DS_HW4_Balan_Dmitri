@@ -36,6 +36,16 @@
 
 Английские фразы train содержат 3–6 слов, русские 2–7; русские в среднем короче (4,2 против 4,7 слова).
 
+**Среда.** CPU, 2 потока, Python 3.11, seed 42, версии в `requirements.txt`.
+
+**Запуск** из корня проекта:
+
+```bash
+pip install -r requirements.txt
+jupyter lab        # открыть notebooks/HW4_A.ipynb и нажать Run All
+python translate.py "tom can't swim."
+```
+
 ## 3. Сравнение
 
 ### 3.1 Поиск ближайшей фразы
