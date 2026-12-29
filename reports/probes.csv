@@ -1,0 +1,17 @@
+проверка,группа,фраза,перевод,ok
+отрицание,much/many,tom doesn't have much.,у тома несколько же.,0
+отрицание,much/many,they don't have many.,у них много не начина.,0
+отрицание,much/many,i don't need much.,мне не так много нужно.,1
+отрицание,much/many,we don't know much.,мы не знаем.,1
+отрицание,с дополнением,tom doesn't have a dog.,у тома нет собака.,1
+отрицание,с дополнением,they don't have a car.,у них нет машины.,1
+отрицание,с дополнением,i don't need money.,мне не нужны деньги.,1
+отрицание,с дополнением,we don't know tom.,мы не знаем тома.,1
+роли,like,does mary like me?,мне нравлюсь мэри?,0
+роли,like,does tom like her?,том понравишься от тома?,0
+роли,like,do they like me?,они мне нравятся?,0
+роли,like,does she like tom?,том любит нравится?,0
+роли,know/help/see,does mary know me?,мэри меня хорошо знают?,1
+роли,know/help/see,does tom help you?,том тебе помогать?,1
+роли,know/help/see,do you see me?,ты меня видишь?,1
+роли,know/help/see,does she know tom?,том знаком с томом?,0
